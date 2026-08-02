@@ -8,12 +8,46 @@
   </head>
   <body>
     <main class="app">
-      <h1>Todoリスト</h1>
+      <header class="app-header">
+        <div>
+          <p class="eyebrow">今日の予定</p>
+          <h1>Todoリスト</h1>
+          <p class="subtext">今日やることをひとつずつ片づけよう</p>
+        </div>
+        <div id="today-date" class="date-badge">--</div>
+      </header>
+
+      <section class="summary" aria-label="タスクの進捗">
+        <div class="summary-card">
+          <span class="summary-label">進捗</span>
+          <strong id="progress-text">0%</strong>
+        </div>
+        <div class="summary-card">
+          <span class="summary-label">残り</span>
+          <strong id="remaining-count">0件</strong>
+        </div>
+        <div class="summary-card">
+          <span class="summary-label">完了</span>
+          <strong id="completed-count">0件</strong>
+        </div>
+      </section>
+
+      <div class="progress-bar" aria-hidden="true">
+        <div id="progress-bar-fill" class="progress-bar-fill"></div>
+      </div>
+
       <form id="todo-form" class="todo-form">
-        <input id="todo-input" type="text" placeholder="タスクを入力" maxlength="80" required />
+        <input id="todo-input" type="text" placeholder="新しいタスクを入力" maxlength="80" required />
         <button type="submit">追加</button>
       </form>
-      <ul id="todo-list" class="todo-list" aria-live="polite"></ul>
+
+      <section class="list-section">
+        <div class="list-heading">
+          <h2>タスク一覧</h2>
+          <span id="task-count" class="task-count">0件</span>
+        </div>
+        <ul id="todo-list" class="todo-list" aria-live="polite"></ul>
+      </section>
     </main>
 
     <script src="script.js"></script>
