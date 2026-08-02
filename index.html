@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todoリスト</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>Todoリスト</h1>
+      <form id="todo-form" class="todo-form">
+        <input id="todo-input" type="text" placeholder="タスクを入力" maxlength="80" required />
+        <button type="submit">追加</button>
+      </form>
+      <ul id="todo-list" class="todo-list" aria-live="polite"></ul>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
